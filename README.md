@@ -130,5 +130,5 @@ Digital-Khata/
 
 ## 🛡️ License & Author
 
-- **Author**: Taimoor Akram
+- **Author**: Abdul Rehman
 - **Repository**: [AbdulRehman-2004-sys/Digital-Khata](https://github.com/AbdulRehman-2004-sys/Digital-Khata)
